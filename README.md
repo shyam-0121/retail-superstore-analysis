@@ -113,6 +113,6 @@ python scripts/mysql_load.py
 ## 👤 Author
 
 **Ghanashyam Kumbhar**  
-BCA Final Year | Shivaji University, Kolhapur  
+BCA| Shivaji University, Kolhapur  
 📧 shyamkumbhar9816@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/shyamkumbhar01)
